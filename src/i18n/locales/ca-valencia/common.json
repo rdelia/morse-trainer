@@ -9,6 +9,7 @@
     "progress": "Progrés",
     "reference": "Referència",
     "wiki": "Wiki",
+    "about": "Sobre mi",
     "settings": "Ajustos"
   },
   "continue": "Continua on ho vas deixar",
@@ -74,5 +75,12 @@
   "installHint": "Instal·la Morse Trainer al teu dispositiu per a un accés ràpid, fins i tot sense connexió.",
   "installIOSHint": "Afig Morse Trainer a la pantalla d'inici: toca la icona de compartir i després \"Afig a la pantalla d'inici\".",
   "installAction": "Instal·la",
-  "installDismiss": "Ara no"
+  "installDismiss": "Ara no",
+  "about": {
+    "title": "Sobre mi",
+    "storyGrandfather": "La curiositat pel codi Morse me la va donar el meu avi, que durant la Segona Guerra Mundial va ser radiotelegrafista en l'aviació italiana.",
+    "storyStudies": "Ho vaig tornar a trobar en els meus estudis d’enginyeria electrònica, en les assignatures de telecomunicacions, i va ser allí on vaig entendre com funcionen els codis.",
+    "photoAlt": "Un vell manipulador telegràfic amb base negra, pom negre i cargols de llautó, damunt d’una estovalla de tela.",
+    "photoCaption": "El manipulador amb el qual el meu avi continuava «entrenant-se»."
+  }
 }

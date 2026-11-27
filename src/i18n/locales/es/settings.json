@@ -28,5 +28,6 @@
   "devModeHint": "Desbloquea todas las lecciones. El progreso se sigue guardando.",
   "aboutTitle": "Acerca de",
   "aboutNote": "Hecho con ❤️ en Valencia. Inspirado por Guillem C.",
-  "aboutLicense": "Publicado bajo la licencia GNU General Public License v3.0."
+  "aboutLicense": "Publicado bajo la licencia GNU General Public License v3.0.",
+  "aboutStoryLink": "Lee mi historia →"
 }

@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { LanguageSwitcher } from '../components/LanguageSwitcher'
 import { useSettingsStore } from '../stores/settingsStore'
@@ -263,6 +264,11 @@ export function SettingsPage() {
 
       <h2 style={{ marginTop: '2rem' }}>{t('aboutTitle')}</h2>
       <p className="muted">{t('aboutNote')}</p>
+      <p>
+        <Link to="/about" style={{ color: '#fff' }}>
+          {t('aboutStoryLink')}
+        </Link>
+      </p>
       <p>
         <a
           href="https://github.com/rdelia/morse-trainer"

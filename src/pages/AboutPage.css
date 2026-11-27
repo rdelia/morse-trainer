@@ -1,0 +1,40 @@
+.about {
+  display: grid;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.about__text p {
+  max-width: 38rem;
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  line-height: 1.65;
+}
+
+.about__figure {
+  margin: 0;
+  max-width: 22rem;
+}
+
+.about__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+}
+
+.about__figure figcaption {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+@media (min-width: 800px) {
+  .about {
+    grid-template-columns: minmax(0, 1fr) 20rem;
+    gap: 2.5rem;
+  }
+}

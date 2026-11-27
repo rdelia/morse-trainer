@@ -15,6 +15,7 @@ const LINKS = [
   { to: '/progress', key: 'progress' },
   { to: '/reference', key: 'reference' },
   { to: '/wiki', key: 'wiki' },
+  { to: '/about', key: 'about' },
   { to: '/settings', key: 'settings' },
 ] as const
 

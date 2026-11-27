@@ -9,6 +9,7 @@
     "progress": "Progress",
     "reference": "Reference",
     "wiki": "Wiki",
+    "about": "About",
     "settings": "Settings"
   },
   "continue": "Continue where you left off",
@@ -74,5 +75,12 @@
   "installHint": "Install Morse Trainer on your device for quick, offline access.",
   "installIOSHint": "Add Morse Trainer to your Home Screen: tap the Share icon, then \"Add to Home Screen\".",
   "installAction": "Install",
-  "installDismiss": "Not now"
+  "installDismiss": "Not now",
+  "about": {
+    "title": "About",
+    "storyGrandfather": "My curiosity for Morse code comes from my grandfather, who was a radio operator in the Italian air force during the Second World War.",
+    "storyStudies": "I came back to it during my electronic engineering studies, in the telecommunications courses, and that is where I understood how codes work.",
+    "photoAlt": "An old telegraph key with a black base, a black knob and brass screws, resting on a woven tablecloth.",
+    "photoCaption": "The key my grandfather kept “training” on."
+  }
 }

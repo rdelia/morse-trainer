@@ -93,7 +93,7 @@ export default defineConfig({
       },
       workbox: {
         cleanupOutdatedCaches: true,
-        globPatterns: ['**/*.{js,css,html,svg,png,jpg,json,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,json,woff2}'],
         // og-image.jpg is only ever fetched by link scrapers, so keep its
         // weight out of every visitor's precache.
         globIgnores: ['**/node_modules/**/*', '**/version.json', '**/og-image.jpg'],

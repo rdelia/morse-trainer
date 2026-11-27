@@ -11,6 +11,7 @@ import { ProgressPage } from './pages/ProgressPage'
 import { ReferencePage } from './pages/ReferencePage'
 import { HistoryPage } from './pages/HistoryPage'
 import { SettingsPage } from './pages/SettingsPage'
+import { AboutPage } from './pages/AboutPage'
 import { useSettingsStore } from './stores/settingsStore'
 import { useProgressStore } from './stores/progressStore'
 import { useTranslation } from 'react-i18next'
@@ -55,6 +56,7 @@ export default function App() {
             <Route path="reference" element={<ReferencePage />} />
             <Route path="wiki" element={<HistoryPage />} />
             <Route path="history" element={<Navigate to="/wiki" replace />} />
+            <Route path="about" element={<AboutPage />} />
             <Route path="settings" element={<SettingsPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>

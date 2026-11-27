@@ -9,6 +9,7 @@
     "progress": "Progreso",
     "reference": "Referencia",
     "wiki": "Wiki",
+    "about": "Sobre mí",
     "settings": "Ajustes"
   },
   "continue": "Continuar donde lo dejaste",
@@ -74,5 +75,12 @@
   "installHint": "Instala Morse Trainer en tu dispositivo para un acceso rápido, incluso sin conexión.",
   "installIOSHint": "Añade Morse Trainer a tu pantalla de inicio: toca el icono de compartir y luego \"Añadir a pantalla de inicio\".",
   "installAction": "Instalar",
-  "installDismiss": "Ahora no"
+  "installDismiss": "Ahora no",
+  "about": {
+    "title": "Sobre mí",
+    "storyGrandfather": "La curiosidad por el código Morse me la dio mi abuelo, que durante la Segunda Guerra Mundial fue radiotelegrafista en la aviación italiana.",
+    "storyStudies": "Volví a encontrarlo en mis estudios de ingeniería electrónica, en las asignaturas de telecomunicaciones, y fue allí donde entendí cómo funcionan los códigos.",
+    "photoAlt": "Un viejo manipulador telegráfico con base negra, pomo negro y tornillos de latón, sobre un mantel de tela.",
+    "photoCaption": "El manipulador con el que mi abuelo seguía «entrenándose»."
+  }
 }

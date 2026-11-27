@@ -9,6 +9,7 @@
     "progress": "Progres",
     "reference": "Referință",
     "wiki": "Wiki",
+    "about": "Despre mine",
     "settings": "Setări"
   },
   "continue": "Continuă de unde ai rămas",
@@ -74,5 +75,12 @@
   "installHint": "Instalează Morse Trainer pe dispozitivul tău pentru acces rapid, chiar și offline.",
   "installIOSHint": "Adaugă Morse Trainer pe ecranul principal: atinge pictograma de distribuire, apoi \"Adaugă pe ecranul principal\".",
   "installAction": "Instalează",
-  "installDismiss": "Nu acum"
+  "installDismiss": "Nu acum",
+  "about": {
+    "title": "Despre mine",
+    "storyGrandfather": "Curiozitatea pentru codul Morse mi-a dat-o bunicul meu, care în timpul celui de-al Doilea Război Mondial a fost radiotelegrafist în aviația italiană.",
+    "storyStudies": "L-am regăsit în studiile mele de inginerie electronică, la cursurile de telecomunicații, și acolo am înțeles cum funcționează codurile.",
+    "photoAlt": "Un vechi manipulator telegrafic cu bază neagră, buton negru și șuruburi de alamă, așezat pe o față de masă din țesătură.",
+    "photoCaption": "Manipulatorul cu care bunicul meu continua să se „antreneze”."
+  }
 }

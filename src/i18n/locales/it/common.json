@@ -9,6 +9,7 @@
     "progress": "Progressi",
     "reference": "Riferimento",
     "wiki": "Wiki",
+    "about": "Chi sono",
     "settings": "Impostazioni"
   },
   "continue": "Riprendi da dove hai lasciato",
@@ -74,5 +75,12 @@
   "installHint": "Installa Morse Trainer sul tuo dispositivo per un accesso rapido, anche offline.",
   "installIOSHint": "Aggiungi Morse Trainer alla schermata Home: tocca l'icona di condivisione, poi \"Aggiungi a Home\".",
   "installAction": "Installa",
-  "installDismiss": "Non ora"
+  "installDismiss": "Non ora",
+  "about": {
+    "title": "Chi sono",
+    "storyGrandfather": "La curiosità per il codice Morse me l'ha data mio nonno, che durante la seconda guerra mondiale fu marconista nell'aviazione italiana.",
+    "storyStudies": "L'ho ritrovato nei miei studi di ingegneria elettronica, nei corsi di telecomunicazioni, ed è lì che ho capito come funzionano i codici.",
+    "photoAlt": "Un vecchio tasto telegrafico con base nera, pomello nero e viti d'ottone, appoggiato su una tovaglia di tessuto.",
+    "photoCaption": "Il tasto con cui mio nonno continuava ad «allenarsi»."
+  }
 }
