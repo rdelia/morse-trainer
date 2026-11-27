@@ -78,8 +78,9 @@
   "installDismiss": "Ara no",
   "about": {
     "title": "Sobre mi",
-    "storyGrandfather": "La curiositat pel codi Morse me la va donar el meu avi, que durant la Segona Guerra Mundial va ser radiotelegrafista en l'aviació italiana.",
-    "storyStudies": "Ho vaig tornar a trobar en els meus estudis d’enginyeria electrònica, en les assignatures de telecomunicacions, i va ser allí on vaig entendre com funcionen els codis.",
+    "storyChildhood": "La curiositat pel codi Morse la vaig tindre per primera vegada de xicotet: el meu avi, que durant la Segona Guerra Mundial va ser radiotelegrafista en l'aviació italiana, continuava entrenant-se amb el manipulador que veieu ací en la foto. Per a mi era un joc.",
+    "storyCommunity": "En créixer, vaig estar en contacte amb el món dels radioaficionats i de la navegació, on saber codi Morse sempre resultava útil.",
+    "storyUniversity": "A la universitat el vaig tornar a trobar en els cursos de telecomunicacions, i va ser allí on vaig entendre la vertadera màgia de la codificació. Hui practique el Morse per diversió i per a estar preparat per a qualsevol eventualitat! :)",
     "photoAlt": "Un vell manipulador telegràfic amb base negra, pom negre i cargols de llautó, damunt d’una estovalla de tela.",
     "photoCaption": "El manipulador amb el qual el meu avi continuava «entrenant-se»."
   }

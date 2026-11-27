@@ -13,8 +13,9 @@ export function AboutPage() {
 
       <div className="about">
         <div className="about__text">
-          <p>{t('about.storyGrandfather')}</p>
-          <p>{t('about.storyStudies')}</p>
+          <p>{t('about.storyChildhood')}</p>
+          <p>{t('about.storyCommunity')}</p>
+          <p>{t('about.storyUniversity')}</p>
         </div>
 
         <figure className="about__figure">

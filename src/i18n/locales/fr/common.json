@@ -78,8 +78,9 @@
   "installDismiss": "Pas maintenant",
   "about": {
     "title": "À propos",
-    "storyGrandfather": "Ma curiosité pour le code Morse vient de mon grand-père, qui fut radiotélégraphiste dans l'aviation italienne pendant la Seconde Guerre mondiale.",
-    "storyStudies": "Je l'ai retrouvé pendant mes études d'ingénierie électronique, dans les cours de télécommunications, et c'est là que j'ai compris comment fonctionnent les codes.",
+    "storyChildhood": "Ma curiosité pour le code Morse est née dans mon enfance : mon grand-père, qui fut radiotélégraphiste dans l'aviation italienne pendant la Seconde Guerre mondiale, continuait à s'entraîner avec le manipulateur que vous voyez sur la photo. Pour moi, c'était un jeu.",
+    "storyCommunity": "En grandissant, j'ai côtoyé le monde des radioamateurs et de la navigation, où connaître le code Morse était toujours utile.",
+    "storyUniversity": "À l'université, je l'ai retrouvé dans les cours de télécommunications, et c'est là que j'ai compris la vraie magie du codage. Aujourd'hui, je pratique le Morse par plaisir et pour être prêt à toute éventualité ! :)",
     "photoAlt": "Un vieux manipulateur télégraphique à base noire, avec un bouton noir et des vis en laiton, posé sur une nappe en tissu.",
     "photoCaption": "Le manipulateur avec lequel mon grand-père continuait à « s'entraîner »."
   }

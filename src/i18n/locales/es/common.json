@@ -78,8 +78,9 @@
   "installDismiss": "Ahora no",
   "about": {
     "title": "Sobre mí",
-    "storyGrandfather": "La curiosidad por el código Morse me la dio mi abuelo, que durante la Segunda Guerra Mundial fue radiotelegrafista en la aviación italiana.",
-    "storyStudies": "Volví a encontrarlo en mis estudios de ingeniería electrónica, en las asignaturas de telecomunicaciones, y fue allí donde entendí cómo funcionan los códigos.",
+    "storyChildhood": "La curiosidad por el código Morse me llegó por primera vez de niño: mi abuelo, que durante la Segunda Guerra Mundial fue radiotelegrafista en la aviación italiana, seguía entrenándose con el manipulador que veis aquí en la foto. Para mí era un juego.",
+    "storyCommunity": "Al crecer, estuve en contacto con el mundo de los radioaficionados y de la navegación, donde saber código Morse siempre resultaba útil.",
+    "storyUniversity": "En la universidad lo reencontré en las asignaturas de telecomunicaciones, y fue allí donde comprendí la verdadera magia de la codificación. Hoy practico el Morse por diversión y para estar preparado ante cualquier eventualidad. :)",
     "photoAlt": "Un viejo manipulador telegráfico con base negra, pomo negro y tornillos de latón, sobre un mantel de tela.",
     "photoCaption": "El manipulador con el que mi abuelo seguía «entrenándose»."
   }

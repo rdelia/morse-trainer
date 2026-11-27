@@ -78,8 +78,9 @@
   "installDismiss": "Not now",
   "about": {
     "title": "About",
-    "storyGrandfather": "My curiosity for Morse code comes from my grandfather, who was a radio operator in the Italian air force during the Second World War.",
-    "storyStudies": "I came back to it during my electronic engineering studies, in the telecommunications courses, and that is where I understood how codes work.",
+    "storyChildhood": "I first became curious about Morse code as a child: my grandfather, who was a radio operator in the Italian air force during the Second World War, kept practising on the key you can see here in the photo. For me it was a game.",
+    "storyCommunity": "Growing up, I stayed in touch with the world of amateur radio and navigation, where knowing Morse code always came in handy.",
+    "storyUniversity": "At university I came across it again in the telecommunications courses, and that is where I understood the real magic of encoding. Today I practise Morse for fun, and to be ready for any eventuality! :)",
     "photoAlt": "An old telegraph key with a black base, a black knob and brass screws, resting on a woven tablecloth.",
     "photoCaption": "The key my grandfather kept “training” on."
   }
